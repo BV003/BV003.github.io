@@ -13,14 +13,14 @@
 - 2022 – 2026: B.S. in Software Engineering, Wuhan University
 - Reviewer, Applied AI Letters (2025); Teaching Assistant, Advanced Programming, Wuhan University (Fall 2023)
 
-## Projects
-
-- [MemServe](https://github.com/PhysFlow/ServerlessLLMonSuperchips): serving models larger than MIG memory on NVIDIA MIG instances with SGLang. A HybridGEMM kernel computes on weights kept in CPU memory, a runtime tunes the GPU/CPU split online from HBM and host-link load, and a serverless control plane places models on SGLang workers on demand.
-
 ## Publications
 
 - [NeuronScope: A Multi-Agent Framework for Explaining Polysemantic Neurons in Language Models](https://arxiv.org/pdf/2601.03671). Weiqi Liu, Yongliang Miao, Haiyan Zhao, Yanguang Liu, Mengnan Du. arXiv, 2026.
 - [MARS-VFL: A Unified Benchmark for Vertical Federated Learning with Realistic Evaluation](https://neurips.cc/virtual/2025/poster/121843). Wei Shen, Weiqi Liu, Mingde Chen, Wenke Huang, Mang Ye. NeurIPS 2025 (Spotlight).
+
+## Projects
+
+- [MemServe](https://github.com/PhysFlow/ServerlessLLMonSuperchips): serving models larger than MIG memory on NVIDIA MIG instances with SGLang. A HybridGEMM kernel computes on weights kept in CPU memory, a runtime tunes the GPU/CPU split online from HBM and host-link load, and a serverless control plane places models on SGLang workers on demand.
 
 ## Writing
 

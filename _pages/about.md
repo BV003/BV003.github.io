@@ -462,88 +462,6 @@ If you'd like to talk, whether it's about something fun, something technical, or
 
 <section class="section">
   <h2 class="section-title">
-    Projects
-  </h2>
-
-  <div class="project-list">
-    <div class="project-item">
-      <div class="project-name">
-        MemServe
-        <a href="https://github.com/PhysFlow/ServerlessLLMonSuperchips" class="pub-link project-link" target="_blank">
-          Code
-        </a>
-      </div>
-      <div class="project-desc">Serving models larger than MIG memory on NVIDIA MIG instances with SGLang.</div>
-      <ul class="project-points">
-        <li>HybridGEMM kernel that computes on weights kept in CPU memory.</li>
-        <li>Runtime that tunes the split ratio alpha online from HBM and host-link load.</li>
-        <li>Serverless control plane that places models on SGLang workers on demand.</li>
-      </ul>
-    </div>
-  </div>
-
-  <style>
-    .project-list {
-      margin-top: 8px;
-    }
-
-    .project-item {
-      padding: 16px 0;
-    }
-
-    .project-item:first-child {
-      padding-top: 8px;
-    }
-
-    .project-item:last-child {
-      padding-bottom: 0;
-    }
-
-    .project-name {
-      font-family: 'Crimson Pro', Georgia, serif;
-      font-size: var(--fs-base);
-      font-weight: 400;
-      color: var(--primary);
-      margin-bottom: 4px;
-    }
-
-    .pub-link.project-link {
-      margin-left: 8px;
-      align-items: baseline;
-    }
-
-
-    .project-desc {
-      font-size: var(--fs-sm);
-      color: var(--text);
-      line-height: 1.5;
-    }
-
-    .project-points {
-      margin: 6px 0 0;
-      padding: 0;
-      list-style: none;
-      font-size: var(--fs-sm);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    .project-points li {
-      position: relative;
-      padding-left: 16px;
-    }
-
-    .project-points li::before {
-      content: "–";
-      position: absolute;
-      left: 0;
-    }
-  </style>
-
-</section>
-
-<section class="section">
-  <h2 class="section-title">
     Academic Publications
   </h2>
 
@@ -701,6 +619,63 @@ If you'd like to talk, whether it's about something fun, something technical, or
       </div>
     </div>
   </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">
+    Projects
+  </h2>
+
+  <div class="project-list">
+    <div class="project-item">
+      <div class="project-name">
+        MemServe
+      </div>
+      <div class="project-desc">Serving LLMs larger than a MIG slice's memory by computing on weights in CPU memory.</div>
+      <div class="project-links">
+        <a href="https://github.com/PhysFlow/ServerlessLLMonSuperchips" class="pub-link" target="_blank">Code</a>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .project-list {
+      margin-top: 8px;
+    }
+
+    .project-item {
+      padding: 16px 0;
+    }
+
+    .project-item:first-child {
+      padding-top: 8px;
+    }
+
+    .project-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .project-name {
+      font-family: 'Crimson Pro', Georgia, serif;
+      font-size: var(--fs-base);
+      font-weight: 400;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .project-links {
+      margin-top: 4px;
+    }
+
+
+    .project-desc {
+      font-size: var(--fs-sm);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+  </style>
+
 </section>
 
 <!-- ## Popular Publications -->
