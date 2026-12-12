@@ -251,7 +251,6 @@ layout: null
         <a href="https://github.com/BV003" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/michael-liu-0673452b1/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://scholar.google.com/citations?user=SYCjc44AAAAJ&hl=en&oi=sra" target="_blank" rel="noopener">Scholar</a>
-        <a href="/files/cv.pdf" target="_blank" rel="noopener">CV</a>
   </nav>
 
   <style>

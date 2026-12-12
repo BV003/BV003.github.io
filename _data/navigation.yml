@@ -9,9 +9,6 @@
 
 main:
         
-  - title: "CV"
-    url: /files/cv.pdf
-
   - title: "Blog"
     url: "https://bv003me.vercel.app/"
     
