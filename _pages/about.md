@@ -26,7 +26,7 @@ layout: null
   <meta property="profile:first_name" content="Weiqi">
   <meta property="profile:last_name" content="Liu">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:creator" content="@bbz377889285007">
+  <meta name="twitter:creator" content="@weiqiliu_">
 
   <!-- Structured data: tells search engines and AI exactly who this page is about -->
   <script type="application/ld+json">
@@ -53,7 +53,7 @@ layout: null
       "knowsAbout": ["AI systems", "LLM inference", "Software engineering", "Investing", "Cryptocurrency", "Writing"],
       "sameAs": [
         "https://bv003me.vercel.app/",
-        "https://x.com/bbz377889285007",
+        "https://x.com/weiqiliu_",
         "https://michaelliu899840.substack.com/",
         "https://github.com/BV003",
         "https://www.linkedin.com/in/michael-liu-0673452b1/",
@@ -246,7 +246,7 @@ layout: null
         <a href="https://bv003me.vercel.app/" target="_blank" rel="noopener">Writing</a>
         <a href="/sites/">Websites</a>
         <a href="mailto:michaelliuwq003@gmail.com">Email</a>
-        <a href="https://x.com/bbz377889285007" target="_blank" rel="noopener">X</a>
+        <a href="https://x.com/weiqiliu_" target="_blank" rel="noopener">X</a>
         <a href="https://michaelliu899840.substack.com/" target="_blank" rel="noopener">Substack</a>
         <a href="https://github.com/BV003" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/michael-liu-0673452b1/" target="_blank" rel="noopener">LinkedIn</a>
