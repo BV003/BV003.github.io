@@ -331,11 +331,16 @@ layout: null
 Hi.
 <br>
 I'm Weiqi Liu, and you can call me Michael.
-<br>
-I'm an engineer who builds software and AI systems. I'm also interested in investing, cryptocurrency, literary writing, and aesthetics.
 </p>
 <p class="about-text">
-If you'd like to talk, whether it's about something fun, something technical, or something about money, please drop me an <a href="mailto:michaelliuwq003@gmail.com" class="inline-link">e-mail</a>. I'd be glad to hear from you.
+I do both research and engineering.
+<br>
+I've worked on software and AI systems.
+<br>
+I'm also interested in investing, cryptocurrency, literary writing, and aesthetics.
+</p>
+<p class="about-text">
+If you'd like to talk, please drop me an <a href="mailto:michaelliuwq003@gmail.com" class="inline-link">e-mail</a>. I'd be glad to hear from you.
 </p>
 </section>
 
