@@ -391,6 +391,101 @@ If you'd like to talk, please drop me an <a href="mailto:michaelliuwq003@gmail.c
 
 
 <section class="section">
+
+<h2 class="section-title">
+  Education
+</h2>
+
+<div class="edu-list">
+  <div class="edu-item">
+    <div class="edu-info">
+      <div class="edu-main">
+        <span class="edu-school">University of Washington, Seattle</span>
+        <span class="edu-date">2026 – Present</span>
+      </div>
+      <div class="edu-degree">M.S. in Electrical and Computer Engineering</div>
+    </div>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-info">
+      <div class="edu-main">
+        <span class="edu-school">Wuhan University</span>
+        <span class="edu-date">2022 – 2026</span>
+      </div>
+      <div class="edu-degree">B.S. in Software Engineering</div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .edu-list {
+    margin-top: 8px;
+  }
+
+  .edu-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+  }
+
+  .edu-item:first-child {
+    padding-top: 8px;
+  }
+
+
+  .edu-item:last-child {
+
+    padding-bottom: 0;
+
+  }
+
+
+  .edu-info {
+    flex: 1;
+  }
+  
+  .edu-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+
+  .edu-school {
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-size: var(--fs-base);
+    font-weight: 400;
+    color: var(--primary);
+  }
+
+  .edu-date {
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    color: var(--text-light);
+    flex-shrink: 0;
+  }
+
+  .edu-degree {
+    font-size: var(--fs-sm);
+    color: var(--text);
+  }
+  
+  @media (max-width: 600px) {
+
+    .edu-main {
+      flex-direction: column;
+      gap: 4px;
+    }
+  }
+</style>
+</section>
+
+
+<section class="section">
   <h2 class="section-title">
     Work Experience
   </h2>
@@ -683,102 +778,6 @@ If you'd like to talk, please drop me an <a href="mailto:michaelliuwq003@gmail.c
 </section>
 
 <!-- ## Popular Publications -->
-
-
-
-<section class="section">
-
-<h2 class="section-title">
-  Education
-</h2>
-
-<div class="edu-list">
-  <div class="edu-item">
-    <div class="edu-info">
-      <div class="edu-main">
-        <span class="edu-school">University of Washington, Seattle</span>
-        <span class="edu-date">2026 – Present</span>
-      </div>
-      <div class="edu-degree">M.S. in Electrical and Computer Engineering</div>
-    </div>
-  </div>
-
-  <div class="edu-item">
-    <div class="edu-info">
-      <div class="edu-main">
-        <span class="edu-school">Wuhan University</span>
-        <span class="edu-date">2022 – 2026</span>
-      </div>
-      <div class="edu-degree">B.S. in Software Engineering</div>
-    </div>
-  </div>
-</div>
-
-<style>
-  .edu-list {
-    margin-top: 8px;
-  }
-
-  .edu-item {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 16px 0;
-  }
-
-  .edu-item:first-child {
-    padding-top: 8px;
-  }
-
-
-  .edu-item:last-child {
-
-    padding-bottom: 0;
-
-  }
-
-
-  .edu-info {
-    flex: 1;
-  }
-  
-  .edu-main {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    margin-bottom: 4px;
-  }
-
-  .edu-school {
-    font-family: 'Crimson Pro', Georgia, serif;
-    font-size: var(--fs-base);
-    font-weight: 400;
-    color: var(--primary);
-  }
-
-  .edu-date {
-    font-family: 'Crimson Pro', Georgia, serif;
-    font-size: var(--fs-sm);
-    font-weight: 500;
-    color: var(--text-light);
-    flex-shrink: 0;
-  }
-
-  .edu-degree {
-    font-size: var(--fs-sm);
-    color: var(--text);
-  }
-  
-  @media (max-width: 600px) {
-
-    .edu-main {
-      flex-direction: column;
-      gap: 4px;
-    }
-  }
-</style>
-</section>
 
 
 <section class="section">
