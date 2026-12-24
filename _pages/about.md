@@ -5,24 +5,24 @@ layout: null
 
 <html lang="en">
   <head>
-  <title>Michael Liu (Weiqi Liu · 刘玮祺)</title>
+  <title>Weiqi (Michael) Liu · 刘玮祺</title>
   <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Michael Liu (Weiqi Liu, 刘玮祺) is an engineer who builds software and AI systems and an M.S. student in Electrical and Computer Engineering at the University of Washington. He writes about tech, investing, cryptocurrency, and life.">
-  <meta name="author" content="Michael Liu">
+  <meta name="description" content="Weiqi (Michael) Liu (刘玮祺) does both research and engineering, has worked on software and AI systems, and is an M.S. student in Electrical and Computer Engineering at the University of Washington. He writes about tech, investing, cryptocurrency, and life.">
+  <meta name="author" content="Weiqi (Michael) Liu">
   <link rel="canonical" href="https://bv003.github.io/">
   <link rel="alternate" type="text/plain" title="LLM summary" href="https://bv003.github.io/llms.txt">
 
   <!-- Link previews (X, LinkedIn, WeChat, Slack, iMessage...) -->
   <meta property="og:type" content="profile">
-  <meta property="og:site_name" content="Michael Liu">
-  <meta property="og:title" content="Michael Liu (Weiqi Liu · 刘玮祺)">
-  <meta property="og:description" content="Engineer building software and AI systems. Writing about tech, investing, and life.">
+  <meta property="og:site_name" content="Weiqi (Michael) Liu">
+  <meta property="og:title" content="Weiqi (Michael) Liu · 刘玮祺">
+  <meta property="og:description" content="Research and engineering in software and AI systems. Writing about tech, investing, and life.">
   <meta property="og:url" content="https://bv003.github.io/">
   <meta property="og:image" content="https://bv003.github.io/images/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Michael Liu, with his signature in Chinese">
+  <meta property="og:image:alt" content="Weiqi (Michael) Liu, with his signature in Chinese">
   <meta property="profile:first_name" content="Weiqi">
   <meta property="profile:last_name" content="Liu">
   <meta name="twitter:card" content="summary_large_image">
@@ -37,15 +37,15 @@ layout: null
     "mainEntity": {
       "@type": "Person",
       "@id": "https://bv003.github.io/#person",
-      "name": "Michael Liu",
-      "alternateName": ["Weiqi Liu", "刘玮祺"],
+      "name": "Weiqi Liu",
+      "alternateName": ["Michael Liu", "Weiqi (Michael) Liu", "刘玮祺"],
       "givenName": "Weiqi",
       "familyName": "Liu",
       "url": "https://bv003.github.io/",
       "image": "https://bv003.github.io/images/og.png",
       "email": "mailto:michaelliuwq003@gmail.com",
-      "jobTitle": "Engineer",
-      "description": "Engineer who builds software and AI systems; interested in investing, cryptocurrency, literary writing, and aesthetics.",
+      "jobTitle": "Researcher and Engineer",
+      "description": "Does both research and engineering; has worked on software and AI systems; interested in investing, cryptocurrency, literary writing, and aesthetics.",
       "alumniOf": [
         {"@type": "CollegeOrUniversity", "name": "University of Washington"},
         {"@type": "CollegeOrUniversity", "name": "Wuhan University"}
@@ -239,7 +239,7 @@ layout: null
 
 <header class="site-header">
   <div class="site-title">
-    <h1 class="header-name">Michael Liu</h1>
+    <h1 class="header-name">Weiqi (Michael) Liu</h1>
     <img src="/images/signature.png" alt="刘玮祺" class="header-signature-img">
   </div>
   <nav class="site-links" aria-label="Links">

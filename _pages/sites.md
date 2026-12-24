@@ -5,14 +5,14 @@ layout: null
 
 <html lang="en">
   <head>
-  <title>My Sites · Michael Liu</title>
+  <title>My Sites · Weiqi (Michael) Liu</title>
   <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Websites built and maintained by Michael Liu (刘玮祺): Deep Learning course notes, Tech Stack Atlas, and a timeline of new AI technologies.">
+  <meta name="description" content="Websites built and maintained by Weiqi (Michael) Liu (刘玮祺): Deep Learning course notes, Tech Stack Atlas, and a timeline of new AI technologies.">
   <link rel="canonical" href="https://bv003.github.io/sites/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="My Sites · Michael Liu">
-  <meta property="og:description" content="Websites built and maintained by Michael Liu.">
+  <meta property="og:title" content="My Sites · Weiqi (Michael) Liu">
+  <meta property="og:description" content="Websites built and maintained by Weiqi (Michael) Liu.">
   <meta property="og:url" content="https://bv003.github.io/sites/">
   <meta property="og:image" content="https://bv003.github.io/images/og.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -193,7 +193,7 @@ layout: null
 <body>
 <main class="container">
 
-  <a href="/" class="back-link">Michael Liu&rsquo;s Homepage &rarr;</a>
+  <a href="/" class="back-link">Weiqi (Michael) Liu&rsquo;s Homepage &rarr;</a>
 
   <div class="terminal">
     <div class="term-bar">
