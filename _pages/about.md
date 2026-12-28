@@ -243,7 +243,7 @@ layout: null
     <img src="/images/signature.png" alt="刘玮祺" class="header-signature-img">
   </div>
   <nav class="site-links" aria-label="Links">
-        <a href="https://bv003me.vercel.app/" target="_blank" rel="noopener">Writing</a>
+        <a href="https://bv003me.vercel.app/" target="_blank" rel="noopener">Blog</a>
         <a href="/sites/">Websites</a>
         <a href="mailto:michaelliuwq003@gmail.com">Email</a>
         <a href="https://x.com/weiqiliu_" target="_blank" rel="noopener">X</a>
